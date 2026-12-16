@@ -21,7 +21,11 @@ Topics covered in this section:
 
 Laboratory exercises developed using CODESYS as part of the Robotics Manufacturing Systems course at Budapest University of Technology and Economics.
 
-Laboratory exercises will be documented here, including implementation, control logic and results.
+#### Available practices
+
+- [Practice 01 — Palletizing System](practice/bme-robotized-manufacturing/practice-01-palletizer/)
+
+*More practical work will be added progressively.*
 
 ## Learning Objectives
 
