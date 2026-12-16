@@ -4,7 +4,7 @@ Personal learning resources, technical notes and practical work related to autom
 
 ## Learning Areas
 
-### 1. PLC Programming
+### 1. [PLC Programming](plc-programming/)
 PLC fundamentals, IEC 61131-3 programming languages, CODESYS and practical laboratory exercises.
 
 ### 2. Control Systems
